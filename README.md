@@ -15,8 +15,8 @@
   </thead>
   <tbody>
     <tr>
-      <td valign="top">🔌 <strong>出身</strong><br>学的是电子信息工程（微电子方向），后来转做嵌入式开发。现在喜欢琢磨怎么用 AI 解决实际问题。</td>
-      <td valign="top">🔌 <strong>Background</strong><br>I studied Electronic Information Engineering with a focus on microelectronics, then moved into embedded systems. These days, I explore practical ways to use AI.</td>
+      <td valign="top">🔌 <strong>出身</strong><br>学的是电子信息工程(集成电路方向)，后来转做嵌入式开发。现在喜欢琢磨怎么用 AI 解决实际问题。</td>
+      <td valign="top">🔌 <strong>Background</strong><br>I studied Electronic Information Engineering with a focus on integrated circuits, then moved into embedded systems. These days, I explore practical ways to use AI.</td>
     </tr>
     <tr>
       <td valign="top">🏄 <strong>属性</strong><br>互联网冲浪选手，偶尔 <strong>S 属性大爆发</strong>（S = Study）。</td>
